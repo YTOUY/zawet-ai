@@ -1,0 +1,237 @@
+[
+  {
+    "source": "cursor/plugins",
+    "skillId": "unslop",
+    "installs": 55599
+  },
+  {
+    "source": "backnotprop/pstack",
+    "skillId": "unslop",
+    "installs": 32129
+  },
+  {
+    "source": "heydamir/unslop",
+    "skillId": "unslop",
+    "installs": 16144
+  },
+  {
+    "source": "theclaymethod/unslop",
+    "skillId": "unslop",
+    "installs": 8445
+  },
+  {
+    "source": "felipebasurto/unslop-ui",
+    "skillId": "unslop-ui",
+    "installs": 4526
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "frontend-design",
+    "installs": 1301668
+  },
+  {
+    "source": "vercel-labs/agent-eval",
+    "skillId": "frontend-design",
+    "installs": 2542
+  },
+  {
+    "source": "pbakaus/impeccable",
+    "skillId": "frontend-design",
+    "installs": 53179
+  },
+  {
+    "source": "buruviqis88/agent-skills-kit",
+    "skillId": "frontend-design",
+    "installs": 51834
+  },
+  {
+    "source": "google-gemini/demolab",
+    "skillId": "gemini-frontend-design",
+    "installs": 13163
+  },
+  {
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-best-practices",
+    "installs": 1178629
+  },
+  {
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-render",
+    "installs": 675122
+  },
+  {
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-create",
+    "installs": 671247
+  },
+  {
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-captions",
+    "installs": 671124
+  },
+  {
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-markup",
+    "installs": 661139
+  },
+  {
+    "source": "microsoft/playwright-cli",
+    "skillId": "playwright-cli",
+    "installs": 252555
+  },
+  {
+    "source": "currents-dev/playwright-best-practices-skill",
+    "skillId": "playwright-best-practices",
+    "installs": 125498
+  },
+  {
+    "source": "liarjsdev/liarjs-skills",
+    "skillId": "playwright-stealth-verify",
+    "installs": 173230
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "webapp-testing",
+    "installs": 244239
+  },
+  {
+    "source": "101-skills/superpowers",
+    "skillId": "agent-browser",
+    "installs": 12
+  },
+  {
+    "source": "vercel-labs/skills",
+    "skillId": "find-skills",
+    "installs": 4926810
+  },
+  {
+    "source": "mattpocock/skills",
+    "skillId": "grill-me",
+    "installs": 1771568
+  },
+  {
+    "source": "designed-by-ai/skills",
+    "skillId": "design-mobile-apps",
+    "installs": 14
+  },
+  {
+    "source": "flowkit-labs/skills",
+    "skillId": "reddit-automation",
+    "installs": 14
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "mcp-builder",
+    "installs": 163654
+  },
+  {
+    "source": "buruviqis88/agent-skills-kit",
+    "skillId": "mcp-builder",
+    "installs": 56211
+  },
+  {
+    "source": "mcp-use/mcp-use",
+    "skillId": "mcp-builder",
+    "installs": 9682
+  },
+  {
+    "source": "composiohq/awesome-claude-skills",
+    "skillId": "mcp-builder",
+    "installs": 5367
+  },
+  {
+    "source": "mcp-use/skills",
+    "skillId": "mcp-builder",
+    "installs": 776
+  },
+  {
+    "source": "vercel-labs/agent-skills",
+    "skillId": "vercel-react-best-practices",
+    "installs": 1021766
+  },
+  {
+    "source": "securitycenter.ink",
+    "skillId": "react-best-practices",
+    "installs": 14999
+  },
+  {
+    "source": "mastra-ai/mastra",
+    "skillId": "react-best-practices",
+    "installs": 2882
+  },
+  {
+    "source": "buruviqis88/agent-skills-kit",
+    "skillId": "react-best-practices",
+    "installs": 6997
+  },
+  {
+    "source": "alleneubank/claude-code",
+    "skillId": "react-best-practices",
+    "installs": 3198
+  },
+  {
+    "source": "supabase/agent-skills",
+    "skillId": "supabase-postgres-best-practices",
+    "installs": 532156
+  },
+  {
+    "source": "prisma/skills",
+    "skillId": "prisma-postgres",
+    "installs": 489442
+  },
+  {
+    "source": "prisma/skills",
+    "skillId": "prisma-postgres-setup",
+    "installs": 484355
+  },
+  {
+    "source": "neondatabase/agent-skills",
+    "skillId": "neon-postgres",
+    "installs": 344983
+  },
+  {
+    "source": "prisma/skills",
+    "skillId": "prisma-postgres-upgrade",
+    "installs": 80391
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "pdf",
+    "installs": 258829
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "docx",
+    "installs": 246002
+  },
+  {
+    "source": "anthropics/skills",
+    "skillId": "canvas-design",
+    "installs": 161593
+  },
+  {
+    "source": "101-skills/superpowers",
+    "skillId": "python-executor",
+    "installs": 11
+  },
+  {
+    "source": "beltsh/superpowers",
+    "skillId": "python-executor",
+    "installs": 11
+  },
+  {
+    "source": "vercel-labs/agent-browser",
+    "skillId": "agent-browser",
+    "installs": 2269864
+  },
+  {
+    "source": "mattpocock/skills",
+    "skillId": "setup-pre-commit",
+    "installs": 618851
+  },
+  {
+    "source": "emilkowalski/skills",
+    "skillId": "write-swift",
+    "installs": 239531
+  }
+]
